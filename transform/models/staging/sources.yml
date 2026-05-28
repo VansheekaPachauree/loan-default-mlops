@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    description: "Raw German Credit applications, loaded by the loader script."
+    schema: raw
+    tables:
+      - name: loan_applications
+        description: "One row per application. Values are still coded (A11, A93, ...)."
+        columns:
+          - name: application_id
+            description: "Surrogate key added at load time."
