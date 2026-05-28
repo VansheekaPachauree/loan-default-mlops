@@ -1,0 +1,30 @@
+﻿name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements-ci.txt
+
+      - name: Ingest raw data
+        run: python src/loan_default/ingest/load_raw.py
+
+      - name: Build and test dbt models
+        working-directory: transform
+        run: dbt build
+
+      - name: Run smoke tests
+        run: python -m pytest tests/ -q

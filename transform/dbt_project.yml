@@ -1,0 +1,17 @@
+name: "loan_default"
+version: "1.0.0"
+config-version: 2
+
+profile: "loan_default"
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+
+models:
+  loan_default:
+    staging:
+      +materialized: view
+      +schema: clean
+    marts:
+      +materialized: table
+      +schema: features

@@ -1,0 +1,11 @@
+﻿.venv/
+__pycache__/
+*.pyc
+data/loans.duckdb
+mlruns/
+models/
+monitoring/reports/
+monitoring/audit/
+transform/target/
+transform/logs/
+transform/dbt_packages/
