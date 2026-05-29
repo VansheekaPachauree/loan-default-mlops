@@ -6,6 +6,7 @@ data/loans.duckdb
 mlruns/
 monitoring/reports/
 monitoring/audit/
+!monitoring/audit/shap_summary.png
 transform/target/
 transform/logs/
 transform/dbt_packages/
