@@ -215,8 +215,7 @@ that fact in a real audit.
 **Age disparity is direct and large.** Age band is sixth in the SHAP
 ranking and shows the biggest selection-rate gap in the audit. The
 disparity reflects a real base-rate difference — under-25s in this data
-default at ~41% versus ~23% for the 35–44 group — but age is a protected
-characteristic under the UK Equality Act 2010. The model is *predictive* in
+default at ~41% versus ~23% for the 35–44 group — but age is a legally sensitive characteristic in many lending and regulatory contexts. The model is *predictive* in
 a *protected* dimension, which is the classic credit-scoring tension. The
 honest position: surface this for the business team to decide on, rather
 than apply a mitigation silently.
